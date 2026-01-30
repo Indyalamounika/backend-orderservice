@@ -3,9 +3,9 @@ pipeline {
 
     environment {
         AWS_REGION = "us-east-1"
-        ECR_REPO = "order-service"
+        ECR_REPO = "user-service"
         ECS_CLUSTER = "devcluster"
-        ECS_SERVICE = "order-service-task-service-d0srn9u4"
+        ECS_SERVICE = "user-service-task-service-i7exn7t3"
         IMAGE_TAG = "${BUILD_NUMBER}"
         AWS_ACCOUNT_ID = "421318006516"
         ECR_URI = "${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com/${ECR_REPO}"
@@ -66,3 +66,5 @@ pipeline {
         }
     }
 }
+              
+      
